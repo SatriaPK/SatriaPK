@@ -36,25 +36,25 @@ I’m a developer interested in building thoughtful, reliable digital products. 
   <tr>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK/hardware-catalog-pipeline">hardware-catalog-pipeline</a></strong><br />
-      <sub>Open the repository to view its source, README, and implementation details.</sub>
+      <a href="https://github.com/SatriaPK/hardware-catalog-pipeline"><img src="profile/projects/hardware-catalog-pipeline.svg" alt="hardware-catalog-pipeline project card" /></a>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK/klasifikasi_suara_burung">klasifikasi_suara_burung</a></strong><br />
-      <sub>Open the repository to view its source, README, and implementation details.</sub>
+      <a href="https://github.com/SatriaPK/klasifikasi_suara_burung"><img src="profile/projects/klasifikasi_suara_burung.svg" alt="klasifikasi_suara_burung project card" /></a>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK/thymidra-scavange-tracker">thymidra-scavange-tracker</a></strong><br />
-      <sub>Open the repository to view its source, README, and implementation details.</sub>
+      <a href="https://github.com/SatriaPK/thymidra-scavange-tracker"><img src="profile/projects/thymidra-scavange-tracker.svg" alt="thymidra-scavange-tracker project card" /></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK/sistem-manajemen-mahasiswa">sistem-manajemen-mahasiswa</a></strong><br />
-      <sub>Open the repository to view its source, README, and implementation details.</sub>
+      <a href="https://github.com/SatriaPK/sistem-manajemen-mahasiswa"><img src="profile/projects/sistem-manajemen-mahasiswa.svg" alt="sistem-manajemen-mahasiswa project card" /></a>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK/tungku-erp">tungku-erp</a></strong><br />
-      <sub>Open the repository to view its source, README, and implementation details.</sub>
+      <a href="https://github.com/SatriaPK/tungku-erp"><img src="profile/projects/tungku-erp.svg" alt="tungku-erp project card" /></a>
     </td>
     <td width="33%" valign="top">
       <strong><a href="https://github.com/SatriaPK">More repositories</a></strong><br />
@@ -72,7 +72,7 @@ I’m a developer interested in building thoughtful, reliable digital products. 
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SatriaPK&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies for SatriaPK" />
+  <img src="https://trophy.ryglcloud.net/?username=SatriaPK&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies for SatriaPK" />
 </p>
 
 View my [GitHub contributions and activity](https://github.com/SatriaPK).
