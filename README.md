@@ -34,37 +34,31 @@ I’m a developer interested in building thoughtful, reliable digital products. 
 
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/SatriaPK/hardware-catalog-pipeline">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=hardware-catalog-pipeline&hide_border=true&theme=transparent" alt="hardware-catalog-pipeline project card" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK/hardware-catalog-pipeline">hardware-catalog-pipeline</a></strong><br />
+      <sub>Open the repository to view its source, README, and implementation details.</sub>
     </td>
-    <td align="center">
-      <a href="https://github.com/SatriaPK/klasifikasi_suara_burung">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=klasifikasi_suara_burung&hide_border=true&theme=transparent" alt="klasifikasi_suara_burung project card" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK/klasifikasi_suara_burung">klasifikasi_suara_burung</a></strong><br />
+      <sub>Open the repository to view its source, README, and implementation details.</sub>
     </td>
-    <td align="center">
-      <a href="https://github.com/SatriaPK/thymidra-scavange-tracker">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=thymidra-scavange-tracker&hide_border=true&theme=transparent" alt="thymidra-scavange-tracker project card" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK/thymidra-scavange-tracker">thymidra-scavange-tracker</a></strong><br />
+      <sub>Open the repository to view its source, README, and implementation details.</sub>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="https://github.com/SatriaPK/sistem-manajemen-mahasiswa">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=sistem-manajemen-mahasiswa&hide_border=true&theme=transparent" alt="sistem-manajemen-mahasiswa project card" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK/sistem-manajemen-mahasiswa">sistem-manajemen-mahasiswa</a></strong><br />
+      <sub>Open the repository to view its source, README, and implementation details.</sub>
     </td>
-    <td align="center">
-      <a href="https://github.com/SatriaPK/tungku-erp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=tungku-erp&hide_border=true&theme=transparent" alt="tungku-erp project card" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK/tungku-erp">tungku-erp</a></strong><br />
+      <sub>Open the repository to view its source, README, and implementation details.</sub>
     </td>
-    <td align="center">
-      <a href="https://github.com/SatriaPK">
-        <img src="https://github-readme-stats.vercel.app/api?username=SatriaPK&show_icons=true&hide_border=true&theme=transparent" alt="SatriaPK GitHub statistics" />
-      </a>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/SatriaPK">More repositories</a></strong><br />
+      <sub>Explore the rest of my public projects on GitHub.</sub>
     </td>
   </tr>
 </table>
