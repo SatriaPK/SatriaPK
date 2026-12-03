@@ -1,5 +1,3 @@
-# Satria Putra Kurniawan
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=F5F5F5&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Satria+Putra+Kurniawan;" alt="Hi, I'm Satria Putra Kurniawan" />
 </p>
@@ -18,17 +16,11 @@
 
 I’m a developer interested in building thoughtful, reliable digital products. I enjoy combining software engineering with design thinking to create clear, useful experiences. I’m continually learning and exploring ways to make technology more accessible and effective.
 
----
-
 ## Languages and Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,c,dart,php,js,r,java,docker,git,github,vscode,linux,firebase,vercel,postgres,mysql,mongodb,postman" alt="Python, C, Dart, PHP, JavaScript, R, Java, Docker, Git, GitHub, Visual Studio Code, Linux, Firebase, Vercel, PostgreSQL, MySQL, MongoDB, and Postman" />
 </p>
-
-**Also used:** DBeaver
-
----
 
 ## Projects
 
@@ -57,8 +49,6 @@ I’m a developer interested in building thoughtful, reliable digital products. 
     </td>
   </tr>
 </table>
-
----
 
 ## GitHub Activity
 
