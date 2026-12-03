@@ -30,12 +30,15 @@ I’m a developer interested in building thoughtful, reliable digital products. 
 
 ---
 
+## Projects
+
+<!-- Replace the example entries below with your own project links and descriptions. -->
+
+- **[Project name](YOUR_PROJECT_URL)** — Briefly describe the problem it solves, your contribution, and the technologies used.
+- **[Project name](YOUR_PROJECT_URL)** — Briefly describe a project you are proud of and link to its repository or live demo.
+
+---
+
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SatriaPK&show_icons=true&hide_border=true&rank_icon=github" alt="SatriaPK's GitHub contribution statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SatriaPK&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies for SatriaPK" />
-</p>
+View my [GitHub contributions and activity](https://github.com/SatriaPK).
