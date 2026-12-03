@@ -32,13 +32,53 @@ I’m a developer interested in building thoughtful, reliable digital products. 
 
 ## Projects
 
-<!-- Replace the example entries below with your own project links and descriptions. -->
-
-- **[Project name](YOUR_PROJECT_URL)** — Briefly describe the problem it solves, your contribution, and the technologies used.
-- **[Project name](YOUR_PROJECT_URL)** — Briefly describe a project you are proud of and link to its repository or live demo.
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/SatriaPK/hardware-catalog-pipeline">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=hardware-catalog-pipeline&hide_border=true&theme=transparent" alt="hardware-catalog-pipeline project card" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SatriaPK/klasifikasi_suara_burung">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=klasifikasi_suara_burung&hide_border=true&theme=transparent" alt="klasifikasi_suara_burung project card" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SatriaPK/thymidra-scavange-tracker">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=thymidra-scavange-tracker&hide_border=true&theme=transparent" alt="thymidra-scavange-tracker project card" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/SatriaPK/sistem-manajemen-mahasiswa">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=sistem-manajemen-mahasiswa&hide_border=true&theme=transparent" alt="sistem-manajemen-mahasiswa project card" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SatriaPK/tungku-erp">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SatriaPK&repo=tungku-erp&hide_border=true&theme=transparent" alt="tungku-erp project card" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/SatriaPK">
+        <img src="https://github-readme-stats.vercel.app/api?username=SatriaPK&show_icons=true&hide_border=true&theme=transparent" alt="SatriaPK GitHub statistics" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## GitHub Activity
+
+<p align="center">
+  <img src="profile/streak.svg" alt="SatriaPK's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SatriaPK&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies for SatriaPK" />
+</p>
 
 View my [GitHub contributions and activity](https://github.com/SatriaPK).
